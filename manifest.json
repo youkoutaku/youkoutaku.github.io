@@ -1,5 +1,5 @@
 {
-  "name": "Guang-Ze Yang | Robotics & Control",
+  "name": "Guang-Ze Yang",
   "short_name": "Youk",
   "icons": [
     {
@@ -13,7 +13,7 @@
       "type": "image/png"
     }
   ],
-  "theme_color": "#404040",
+  "theme_color": "#fafafc",
   "background_color": "#ffffff",
   "display": "standalone",
   "start_url": "/"
